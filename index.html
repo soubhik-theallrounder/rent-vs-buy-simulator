@@ -26,7 +26,7 @@ document.getElementById("gform").addEventListener("submit",function(e){e.prevent
 fetch("https://formsubmit.co/ajax/soubhik11das@gmail.com",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({_subject:"Access request: "+location.pathname,email:m,app:location.href})}).then(function(r){if(!r.ok)throw 0;g.textContent="Request sent. You will get an email once approved."}).catch(function(){g.innerHTML='Could not send. Please email <a href="mailto:soubhik11das@gmail.com?subject=Access%20request&body=Please%20approve%20'+encodeURIComponent(m)+'">soubhik11das@gmail.com</a> directly.'})})})();</script>
 
 <header><h1>Rent vs Buy Simulator</h1><p>Compare the net worth of buying a home with renting and investing the difference, year by year.</p></header>
-<main><div><div class="panel"><h2>Buying</h2>
+<div style="max-width:1040px;margin:12px auto;padding:10px 16px;border:1px solid #d9b45c;background:#fff8e1;color:#5a4300;border-radius:10px;font:13px/1.5 system-ui,sans-serif"><b>Disclaimer:</b> This is a simulation for learning only. It is not investment, financial, tax or legal advice. I am not a SEBI-registered investment adviser, research analyst or any other registered professional. Figures are illustrative. Check real data yourself and consult a registered professional before any decision.</div><main><div><div class="panel"><h2>Buying</h2>
 <label>Home price (₹)</label><input id="price" type="number" value="8000000">
 <label>Down payment, %</label><input id="downPct" type="number" value="20">
 <label>Closing costs, %</label><input id="closingPct" type="number" value="7">
